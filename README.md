@@ -1,6 +1,5 @@
 # 🛡️ Threat Hunt Report: Papertrail
 
-**Analyst:** Kamerin Crawford
 **Date Completed:** 2026-04-01  
 **Environment Investigated:** nathan-iel-vm  
 **Timeframe:** July 18, 2025  
